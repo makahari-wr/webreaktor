@@ -1,2 +1,22 @@
+# Hugo
+public/
+resources/_gen/
 hugo_stats.json
-hoi
+.hugo_build.lock
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Build output
+httpdocs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
